@@ -8,6 +8,8 @@ Thus, when a record is successfully deleted:
 * The mock back-end will cascade delete all dependent child records to prevent orphans.
 * All dependent child records will be unloaded from the Ember Data store.
 
+Note that "parent" records can exist without children. An artist can be created with 0 albums but albums can be added to the artist after creation. An album can be created with 0 songs but songs can be added to the album after creation.
+
 ### Artist
 Attributes:
 * name (string)
