@@ -1,4 +1,4 @@
-# Components
+### Jump to:
 - [Artists](#artist)
 - [Albums](#album)
 - [New](#new-resource)
