@@ -8,6 +8,7 @@
 * Sends a GET request to `/artists?include=albums`
 * Artists' albums can be viewed in this template so albums are sideloaded to minimize back-end calls.
 * Updating an artist's attributes in this route will send a PATCH request to `/artists/:artist_id`
+* Deleting an artist will send a DELETE request to `/artists/:artist_id`
 
 
 #### Route **/albums**
@@ -15,6 +16,7 @@
 * Album's artist name and songs can be viewed in this template so artist, songs are sideloaded to minimize back-end calls.
 * Note: If artists and albums are already loaded in the Ember Data store, visiting this route will only GET songs from the back-end.
 * Updating an album's attributes in this route will send a PATCH request to `/albums/:album_id`
+* Deleting an album will send a DELETE request to `/albums/:album_id`
 
 
 #### Route **/new**
